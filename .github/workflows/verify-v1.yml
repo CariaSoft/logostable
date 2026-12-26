@@ -39,3 +39,14 @@ jobs:
       - name: Check Tauri backend
         working-directory: src-tauri
         run: cargo check
+
+      - name: Build unsigned Windows MSI
+        run: npm run tauri -- build --bundles msi --no-sign --ci
+
+      - name: Upload Windows MSI for smoke testing
+        uses: actions/upload-artifact@v4
+        with:
+          name: logostable-windows-msi
+          path: src-tauri/target/release/bundle/msi/*.msi
+          if-no-files-found: error
+          retention-days: 7

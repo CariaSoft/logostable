@@ -549,11 +549,10 @@ fn collect_note_files(
         } else if metadata.is_file() {
             let relative = path
                 .strip_prefix(base)
-                .map_err(|error| format!("Not yolu çözümlenemedi: {error}"))?;
-            out.push((
-                path,
-                relative.to_string_lossy().replace('\\', "/"),
-            ));
+                .map_err(|error| format!("Not yolu çözümlenemedi: {error}"))?
+                .to_string_lossy()
+                .replace('\\', "/");
+            out.push((path, relative));
         }
     }
     Ok(())

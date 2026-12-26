@@ -12,15 +12,177 @@ msgstr "+K"
 msgid "topbar.add_article"
 msgstr "+M"
 
+msgid "topbar.add_book_title"
+msgstr "Kitap ekle"
+
+msgid "topbar.add_article_title"
+msgstr "Makale ekle"
+
+msgid "topbar.single_page"
+msgstr "Tek sayfa"
+
+msgid "topbar.double_spread"
+msgstr "Çift sayfa"
+
+msgid "topbar.light_theme"
+msgstr "Açık tema"
+
+msgid "topbar.dark_theme"
+msgstr "Koyu tema"
+
 msgid "workspace.lock"
 msgstr "Yerleşimi Kilitle"
 
+msgid "workspace.unlock"
+msgstr "Yerleşim kilidini aç"
+
+msgid "workspace.locked"
+msgstr "Yerleşim kilitli"
+
 msgid "workspace.reset"
 msgstr "Çalışma Alanını Sıfırla"
+
+msgid "workspace.storage_error"
+msgstr "Çalışma alanı değişiklikleri kaydedilemedi."
+
+msgid "pdf.select"
+msgstr "PDF aç"
+
+msgid "pdf.file_load_error"
+msgstr "PDF dosyası açılamadı."
+
+msgid "pdf.no_document"
+msgstr "Okumaya başlamak için bir PDF seçin."
+
+msgid "pdf.loading"
+msgstr "Yükleniyor..."
+
+msgid "pdf.left_page"
+msgstr "PDF SOL"
+
+msgid "pdf.right_page"
+msgstr "PDF SAĞ"
+
+msgid "pdf.page_prefix"
+msgstr "s."
+
+msgid "pdf.previous_page"
+msgstr "Önceki sayfa"
+
+msgid "pdf.next_page"
+msgstr "Sonraki sayfa"
+
+msgid "pdf.render_error"
+msgstr "Sayfa çizilemedi."
+
+msgid "pdf.note_placeholder"
+msgstr "s.{page} notu (masa + PDF)"
+
+msgid "pdf.save_note"
+msgstr "Notu kaydet"
+
+msgid "pdf.saving"
+msgstr "Kaydediliyor..."
+
+msgid "pdf.save_error"
+msgstr "Not PDF'e eklenemedi."
+
+msgid "pdf.memory_only"
+msgstr "Değişiklikler yalnızca bellekte; diskteki özgün dosya değiştirilmedi."
+
+msgid "notes.empty"
+msgstr "Henüz masa notu yok."
+
+msgid "notes.page"
+msgstr "Sayfa"
+
+msgid "scrubber.first_page"
+msgstr "İlk sayfa"
+
+msgid "scrubber.previous_page"
+msgstr "Önceki"
+
+msgid "scrubber.next_page"
+msgstr "Sonraki"
+
+msgid "scrubber.last_page"
+msgstr "Son sayfa"
+
+msgid "scrubber.label"
+msgstr "Sayfa şeridi"
+
+msgid "scrubber.show"
+msgstr "Sayfa şeridini göster"
+
+msgid "scrubber.pin"
+msgstr "Şeridi sabitle"
+
+msgid "scrubber.auto_hide"
+msgstr "Şeridi otomatik gizle"
 
 msgid "export.linked"
 msgstr "Bağlantılı (Hafif)"
 
 msgid "export.packaged"
 msgstr "Tümü Paketli (Taşınabilir Arşiv)"
+
+msgid "dock.detach"
+msgstr "Modu ayrı pencerede aç"
+
+msgid "dock.collapse"
+msgstr "Sağ dock'u daralt"
+
+msgid "dock.expand"
+msgstr "Sağ dock'u genişlet"
+
+msgid "dock.note_placeholder"
+msgstr "Masa notu yaz"
+
+msgid "dock.add_note"
+msgstr "Not ekle"
+
+msgid "dock.import_package"
+msgstr "Masa paketi aç (.ltdesk)"
+
+msgid "dock.export_linked"
+msgstr "Bağlantılı dışa aktar"
+
+msgid "dock.export_packaged"
+msgstr "Tümü paketli dışa aktar"
+
+msgid "dock.imported"
+msgstr "Masa paketi içe aktarıldı"
+
+msgid "dock.exported"
+msgstr "Masa paketi dışa aktarıldı"
+
+msgid "dock.no_notes"
+msgstr "Henüz masa notu yok."
+
+msgid "dock.no_zotero"
+msgstr "Zotero anlık görüntüsü yüklenmedi."
+
+msgid "dock.switch_to_english"
+msgstr "Switch to English"
+
+msgid "dock.switch_to_turkish"
+msgstr "Türkçeye geç"
+
+msgid "pdf.disk_saved"
+msgstr "Notlar yedek alınarak PDF'e kaydedilir."
+
+msgid "pdf.save_locked"
+msgstr "PDF başka bir programda açık olabilir; yedeğiniz {backupDir} içinde güvende."
+
+msgid "dock.load_zotero"
+msgstr "Zotero veritabanı yükle"
+
+msgid "zotero.read_error"
+msgstr "Zotero veritabanı okunamadı ve geçerli bir kayıtlı anlık görüntü bulunamadı."
+
+msgid "zotero.snapshot_fallback"
+msgstr "Zotero veritabanı okunamadı; son kaydedilen anlık görüntü kullanılıyor."
+
+msgid "zotero.items_loaded"
+msgstr "{count} Zotero kaydı yüklendi."
 

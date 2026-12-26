@@ -7,19 +7,181 @@ msgid "app.title"
 msgstr "Logos Table"
 
 msgid "topbar.add_book"
-msgstr "+B"
+msgstr "+K"
 
 msgid "topbar.add_article"
-msgstr "+A"
+msgstr "+M"
+
+msgid "topbar.add_book_title"
+msgstr "Add book"
+
+msgid "topbar.add_article_title"
+msgstr "Add article"
+
+msgid "topbar.single_page"
+msgstr "Single page"
+
+msgid "topbar.double_spread"
+msgstr "Double spread"
+
+msgid "topbar.light_theme"
+msgstr "Light theme"
+
+msgid "topbar.dark_theme"
+msgstr "Dark theme"
 
 msgid "workspace.lock"
 msgstr "Lock Layout"
 
+msgid "workspace.unlock"
+msgstr "Unlock Layout"
+
+msgid "workspace.locked"
+msgstr "Layout locked"
+
 msgid "workspace.reset"
 msgstr "Reset Workspace"
+
+msgid "workspace.storage_error"
+msgstr "Workspace changes could not be saved."
+
+msgid "pdf.select"
+msgstr "Open PDF"
+
+msgid "pdf.file_load_error"
+msgstr "Could not load this PDF."
+
+msgid "pdf.no_document"
+msgstr "Choose a PDF to start reading."
+
+msgid "pdf.loading"
+msgstr "Loading..."
+
+msgid "pdf.left_page"
+msgstr "PDF LEFT"
+
+msgid "pdf.right_page"
+msgstr "PDF RIGHT"
+
+msgid "pdf.page_prefix"
+msgstr "p."
+
+msgid "pdf.previous_page"
+msgstr "Previous page"
+
+msgid "pdf.next_page"
+msgstr "Next page"
+
+msgid "pdf.render_error"
+msgstr "Could not render page."
+
+msgid "pdf.note_placeholder"
+msgstr "p.{page} note (desk + PDF)"
+
+msgid "pdf.save_note"
+msgstr "Save note"
+
+msgid "pdf.saving"
+msgstr "Saving..."
+
+msgid "pdf.save_error"
+msgstr "Could not add the note to this PDF."
+
+msgid "pdf.memory_only"
+msgstr "Changes are in memory only; the original file on disk is unchanged."
+
+msgid "notes.empty"
+msgstr "No desk notes yet."
+
+msgid "notes.page"
+msgstr "Page"
+
+msgid "scrubber.first_page"
+msgstr "First page"
+
+msgid "scrubber.previous_page"
+msgstr "Previous"
+
+msgid "scrubber.next_page"
+msgstr "Next"
+
+msgid "scrubber.last_page"
+msgstr "Last page"
+
+msgid "scrubber.label"
+msgstr "Page scrubber"
+
+msgid "scrubber.show"
+msgstr "Show page scrubber"
+
+msgid "scrubber.pin"
+msgstr "Pin scrubber"
+
+msgid "scrubber.auto_hide"
+msgstr "Auto-hide scrubber"
 
 msgid "export.linked"
 msgstr "Linked (Lightweight)"
 
 msgid "export.packaged"
 msgstr "Packaged (Portable Archive)"
+
+msgid "dock.detach"
+msgstr "Open mode in a separate window"
+
+msgid "dock.collapse"
+msgstr "Collapse right dock"
+
+msgid "dock.expand"
+msgstr "Expand right dock"
+
+msgid "dock.note_placeholder"
+msgstr "Write a desk note"
+
+msgid "dock.add_note"
+msgstr "Add note"
+
+msgid "dock.import_package"
+msgstr "Open desk package (.ltdesk)"
+
+msgid "dock.export_linked"
+msgstr "Export linked"
+
+msgid "dock.export_packaged"
+msgstr "Export packaged"
+
+msgid "dock.imported"
+msgstr "Desk package imported"
+
+msgid "dock.exported"
+msgstr "Desk package exported"
+
+msgid "dock.no_notes"
+msgstr "No desk notes yet."
+
+msgid "dock.no_zotero"
+msgstr "No Zotero snapshot loaded."
+
+msgid "dock.switch_to_english"
+msgstr "Switch to English"
+
+msgid "dock.switch_to_turkish"
+msgstr "Switch to Turkish"
+
+msgid "pdf.disk_saved"
+msgstr "Notes are saved to the PDF with a backup."
+
+msgid "pdf.save_locked"
+msgstr "PDF may be open in another program; your backup is safe in {backupDir}."
+
+msgid "dock.load_zotero"
+msgstr "Load Zotero database"
+
+msgid "zotero.read_error"
+msgstr "Could not read Zotero database and no valid saved snapshot was available."
+
+msgid "zotero.snapshot_fallback"
+msgstr "Zotero database could not be read; using the last saved snapshot."
+
+msgid "zotero.items_loaded"
+msgstr "Loaded {count} Zotero items."

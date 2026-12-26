@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "app.title"
+msgstr "Logos Table"
+
+msgid "topbar.add_book"
+msgstr "+K"
+
+msgid "topbar.add_article"
+msgstr "+M"
+
+msgid "workspace.lock"
+msgstr "Yerleşimi Kilitle"
+
+msgid "workspace.reset"
+msgstr "Çalışma Alanını Sıfırla"
+
+msgid "export.linked"
+msgstr "Bağlantılı (Hafif)"
+
+msgid "export.packaged"
+msgstr "Tümü Paketli (Taşınabilir Arşiv)"
+

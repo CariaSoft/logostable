@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "app.title"
+msgstr "Logos Table"
+
+msgid "topbar.add_book"
+msgstr "+B"
+
+msgid "topbar.add_article"
+msgstr "+A"
+
+msgid "workspace.lock"
+msgstr "Lock Layout"
+
+msgid "workspace.reset"
+msgstr "Reset Workspace"
+
+msgid "export.linked"
+msgstr "Linked (Lightweight)"
+
+msgid "export.packaged"
+msgstr "Packaged (Portable Archive)"

@@ -62,7 +62,7 @@ interface RightDockProps {
   libraryItems: LibraryItemMeta[];
   activeLibraryItemId: string | null;
   detachedMode?: RightPanelMode | null;
-  lang: "tr" | "en";
+  lang: "tr" | "en" | "zh_CN";
   labels: {
     detach: string;
     collapse: string;
@@ -348,7 +348,7 @@ export function RightDock({
           <header className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <div className="flex min-w-0 flex-wrap items-center gap-1.5">
               <h2 className="min-w-0 truncate text-xs font-semibold tracking-wider text-slate-500">
-                {labels.modes[activeMode].toLocaleUpperCase(lang)}
+                {labels.modes[activeMode].toLocaleUpperCase(lang.replace("_", "-"))}
               </h2>
               {supportsScope && onChangePanelScope && (
                 <div className="inline-flex items-center rounded border border-slate-200 bg-slate-50 p-0.5 text-[10px] dark:border-slate-700 dark:bg-slate-900">

@@ -1,13 +1,24 @@
 import { useEffect, useState } from "react";
-import { LayoutGrid, Sliders, X } from "lucide-react";
+import { Check, Languages, LayoutGrid, Sliders, X } from "lucide-react";
 
 export type NotesScratchpadLayout =
   | "single-panel"
   | "separate-panels"
   | "auto";
 
+export type AppLanguage = "tr" | "en" | "zh_CN";
+
+const LANGUAGE_OPTIONS: { code: AppLanguage; nativeName: string }[] = (
+  [
+    { code: "en", nativeName: "English" },
+    { code: "tr", nativeName: "Türkçe" },
+    { code: "zh_CN", nativeName: "中国人" },
+  ] satisfies { code: AppLanguage; nativeName: string }[]
+).sort((a, b) => a.nativeName.localeCompare(b.nativeName, "en"));
+
 interface SettingsModalProps {
   open: boolean;
+  lang: AppLanguage;
   catalogUrl: string;
   zoteroCount: number;
   pdfFolderCount: number;
@@ -21,6 +32,8 @@ interface SettingsModalProps {
     close: string;
     tabGeneral: string;
     tabAppearance: string;
+    tabLanguage: string;
+    languageTitle: string;
     viewLayoutTitle: string;
     layoutSingle: string;
     layoutSeparate: string;
@@ -43,6 +56,7 @@ interface SettingsModalProps {
     exportLibraryJson: string;
   };
   onClose: () => void;
+  onChangeLang: (lang: AppLanguage) => void;
   onChangeViewLayout: (layout: NotesScratchpadLayout) => void;
   onImportZoteroJsonFile: (file: File) => Promise<void>;
   onSelectPdfFolder: (files: File[]) => Promise<void>;
@@ -54,6 +68,7 @@ interface SettingsModalProps {
 
 export function SettingsModal({
   open,
+  lang,
   catalogUrl,
   zoteroCount,
   pdfFolderCount,
@@ -64,6 +79,7 @@ export function SettingsModal({
   isTauri,
   labels,
   onClose,
+  onChangeLang,
   onChangeViewLayout,
   onImportZoteroJsonFile,
   onSelectPdfFolder,
@@ -72,9 +88,9 @@ export function SettingsModal({
   onFetchCatalogUrl,
   onExportLibraryJson,
 }: SettingsModalProps) {
-  const [activeTab, setActiveTab] = useState<"general" | "appearance">(
-    "general",
-  );
+  const [activeTab, setActiveTab] = useState<
+    "general" | "appearance" | "language"
+  >("general");
   const [urlDraft, setUrlDraft] = useState(catalogUrl);
   const [fetching, setFetching] = useState(false);
   const [indexingFolder, setIndexingFolder] = useState(false);
@@ -145,10 +161,52 @@ export function SettingsModal({
               <LayoutGrid className="h-3.5 w-3.5" />
               <span>{labels.tabAppearance}</span>
             </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab("language")}
+              className={`flex items-center gap-2 rounded-md px-3 py-2 text-left font-medium transition-colors ${
+                activeTab === "language"
+                  ? "bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900"
+                  : "text-slate-700 hover:bg-slate-200/70 dark:text-slate-300 dark:hover:bg-slate-800"
+              }`}
+            >
+              <Languages className="h-3.5 w-3.5" />
+              <span>{labels.tabLanguage}</span>
+            </button>
           </nav>
 
           <div className="min-h-0 flex-1 overflow-y-auto p-5">
-            {activeTab === "general" ? (
+            {activeTab === "language" ? (
+              <div className="space-y-4">
+                <section className="space-y-2.5">
+                  <h3 className="font-semibold text-slate-700 dark:text-slate-200">
+                    {labels.languageTitle}
+                  </h3>
+                  <div className="space-y-2">
+                    {LANGUAGE_OPTIONS.map((option) => {
+                      const active = lang === option.code;
+                      return (
+                        <button
+                          key={option.code}
+                          type="button"
+                          onClick={() => onChangeLang(option.code)}
+                          className={`flex w-full items-center justify-between rounded-lg border px-3.5 py-2.5 text-left text-xs font-medium transition-colors ${
+                            active
+                              ? "border-slate-900 bg-slate-100 text-slate-900 dark:border-slate-100 dark:bg-slate-800 dark:text-white"
+                              : "border-slate-200 text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800/60"
+                          }`}
+                        >
+                          <span>{option.nativeName}</span>
+                          {active && (
+                            <Check className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+                          )}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </section>
+              </div>
+            ) : activeTab === "general" ? (
               <div className="space-y-5">
                 <section className="space-y-2">
                   <h3 className="font-semibold text-slate-700 dark:text-slate-200">

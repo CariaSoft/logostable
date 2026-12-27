@@ -60,6 +60,7 @@ import { SCREEN_PRESETS, type RightPanelMode } from "./presets/screen-presets";
 import { normalizeTagList, normalizeTagName } from "./lib/tagFormat";
 import trLocale from "./locales/tr.json";
 import enLocale from "./locales/en.json";
+import zhCNLocale from "./locales/zh_CN.json";
 import {
   findMatchingPdfFile,
   indexPdfFileList,
@@ -72,6 +73,7 @@ import {
 } from "./lib/zoteroJson";
 import {
   SettingsModal,
+  type AppLanguage,
   type NotesScratchpadLayout,
 } from "./components/SettingsModal";
 import { TopBar } from "./components/TopBar";
@@ -325,10 +327,11 @@ function loadWorkspace(): { workspace: WorkspaceState; failed: boolean } {
 }
 
 export function App() {
-  const [lang, setLang] = useState<"tr" | "en">(() => {
+  const [lang, setLang] = useState<AppLanguage>(() => {
     try {
       const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
-      return saved === "en" ? "en" : "tr";
+      if (saved === "en" || saved === "zh_CN") return saved;
+      return "tr";
     } catch {
       return "tr";
     }
@@ -497,7 +500,12 @@ export function App() {
   const layoutReadRef = useRef(false);
   const detachedMode = useMemo(parseDetachedMode, []);
 
-  const dict = lang === "tr" ? trLocale : enLocale;
+  const dict =
+    lang === "en"
+      ? enLocale
+      : lang === "zh_CN"
+        ? { ...enLocale, ...zhCNLocale }
+        : trLocale;
   const activePreset = useMemo(
     () =>
       SCREEN_PRESETS.find((preset) => preset.id === workspace.activeScreenId) ??
@@ -764,7 +772,11 @@ export function App() {
           setPanelScope(event.newValue);
         }
       } else if (event.key === LANG_STORAGE_KEY) {
-        if (event.newValue === "tr" || event.newValue === "en") {
+        if (
+          event.newValue === "tr" ||
+          event.newValue === "en" ||
+          event.newValue === "zh_CN"
+        ) {
           setLang(event.newValue);
         }
       }
@@ -2403,7 +2415,6 @@ export function App() {
         darkMode={workspace.theme === "dark"}
         locked={workspace.locked}
         zoom={pdfZoom}
-        lang={lang}
         leftDrawerOpen={leftDrawerOpen && leftPresets.length > 0}
         rightDrawerOpen={drawerOpen && rightPresets.length > 0}
         version="0.1.0"
@@ -2426,7 +2437,6 @@ export function App() {
           menuPanels: dict["menu.panels"],
           menuLeftPanel: dict["menu.left_panel"],
           menuRightPanel: dict["menu.right_panel"],
-          menuLanguage: dict["menu.language"],
           menuVersion: dict["menu.version"],
           zoom: dict["topbar.zoom"],
           zoomIn: dict["topbar.zoom_in"],
@@ -2448,9 +2458,6 @@ export function App() {
         onAddArticle={() => handleRequestAddLibrary("article")}
         onToggleLeftPanel={() => setLeftDrawerOpen((open) => !open)}
         onToggleRightPanel={() => setDrawerOpen((open) => !open)}
-        onToggleLanguage={() =>
-          setLang((current) => (current === "tr" ? "en" : "tr"))
-        }
         onZoomIn={() =>
           setPdfZoom((current) => Math.min(3, Math.round((current + 0.25) * 100) / 100))
         }
@@ -2940,6 +2947,7 @@ export function App() {
       )}
       <SettingsModal
         open={settingsOpen}
+        lang={lang}
         catalogUrl={catalogUrl}
         zoteroCount={zoteroItems.length}
         pdfFolderCount={pdfFolderCount}
@@ -2953,6 +2961,8 @@ export function App() {
           close: dict["settings.close"],
           tabGeneral: dict["settings.tab_general"],
           tabAppearance: dict["settings.tab_appearance"],
+          tabLanguage: dict["menu.language"],
+          languageTitle: dict["menu.language"],
           viewLayoutTitle: dict["settings.view_layout_title"],
           layoutSingle: dict["settings.layout_single"],
           layoutSeparate: dict["settings.layout_separate"],
@@ -2975,6 +2985,7 @@ export function App() {
           exportLibraryJson: dict["settings.export_library_json"],
         }}
         onClose={() => setSettingsOpen(false)}
+        onChangeLang={setLang}
         onChangeViewLayout={(nextLayout) => {
           setViewLayout(nextLayout);
           try {

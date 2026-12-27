@@ -10,7 +10,6 @@ import {
   FolderOpen,
   FolderPlus,
   Info,
-  Languages,
   Link2,
   Lock,
   Moon,
@@ -36,7 +35,6 @@ interface TopBarProps {
   darkMode: boolean;
   locked: boolean;
   zoom: number;
-  lang: "tr" | "en";
   leftDrawerOpen: boolean;
   rightDrawerOpen: boolean;
   version?: string;
@@ -59,7 +57,6 @@ interface TopBarProps {
     menuPanels: string;
     menuLeftPanel: string;
     menuRightPanel: string;
-    menuLanguage: string;
     menuVersion: string;
     zoom: string;
     zoomIn: string;
@@ -81,7 +78,6 @@ interface TopBarProps {
   onAddArticle: () => void;
   onToggleLeftPanel: () => void;
   onToggleRightPanel: () => void;
-  onToggleLanguage: () => void;
   onZoomIn: () => void;
   onZoomOut: () => void;
   onZoomReset: () => void;
@@ -97,7 +93,6 @@ export function TopBar({
   darkMode,
   locked,
   zoom,
-  lang,
   leftDrawerOpen,
   rightDrawerOpen,
   version = "0.1.0",
@@ -110,7 +105,6 @@ export function TopBar({
   onAddArticle,
   onToggleLeftPanel,
   onToggleRightPanel,
-  onToggleLanguage,
   onZoomIn,
   onZoomOut,
   onZoomReset,
@@ -378,21 +372,6 @@ export function TopBar({
                 {rightDrawerOpen && (
                   <Check aria-hidden="true" className="h-3.5 w-3.5 text-emerald-600" />
                 )}
-              </button>
-              <div className="mx-2 my-1 border-t border-slate-200 dark:border-slate-700" />
-              <button
-                type="button"
-                onClick={() => {
-                  onToggleLanguage();
-                  setOpenMenu(null);
-                }}
-                className={menuItemClass}
-              >
-                <Languages aria-hidden="true" className="h-3.5 w-3.5 shrink-0" />
-                <span className="flex-1">{labels.menuLanguage}</span>
-                <span className="rounded border border-slate-300 px-1.5 py-0.5 text-[10px] font-semibold dark:border-slate-600">
-                  {lang === "tr" ? "TR → EN" : "EN → TR"}
-                </span>
               </button>
             </div>
           )}

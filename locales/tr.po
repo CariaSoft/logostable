@@ -4,7 +4,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "app.title"
-msgstr "Logos Table"
+msgstr "LogosTable"
 
 msgid "topbar.add_book"
 msgstr "+K"

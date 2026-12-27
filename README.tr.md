@@ -1,10 +1,10 @@
 [English](./README.md) | Türkçe
 
-# Logos Table
+# LogosTable
 
 > **Yerel öncelikli çok kaynaklı okuma, not alma ve çoklu monitör çalışma masası**
 
-Logos Table; **Tauri + React + TypeScript + Tailwind CSS** ile geliştirilmiş bir masaüstü ve web çalışma masasıdır. PDF kitapları, Zotero makalelerini, serbest ve çerçeveli karalama alanlarını, koordinatlı Post-it'leri ve Zotero tarzı çapraz etiketlemeyi çoklu panel ve çoklu monitör desteğiyle bir araya getirir.
+LogosTable; **Tauri + React + TypeScript + Tailwind CSS** ile geliştirilmiş bir masaüstü ve web çalışma masasıdır. PDF kitapları, Zotero makalelerini, serbest ve çerçeveli karalama alanlarını, koordinatlı Post-it'leri ve Zotero tarzı çapraz etiketlemeyi çoklu panel ve çoklu monitör desteğiyle bir araya getirir.
 
 ---
 

@@ -6,6 +6,10 @@
 
 LogosTable; **Tauri + React + TypeScript + Tailwind CSS** ile geliştirilmiş bir masaüstü ve web çalışma masasıdır. PDF kitapları, Zotero makalelerini, serbest ve çerçeveli karalama alanlarını, koordinatlı Post-it'leri ve Zotero tarzı çapraz etiketlemeyi çoklu panel ve çoklu monitör desteğiyle bir araya getirir.
 
+![LogosTable Çalışma Masası](./public/screenshots/screenshot.jpg)
+
+![LogosTable Çoklu Panel Görünümü](./public/screenshots/screenshot2.jpg)
+
 ---
 
 ## Öne Çıkan Özellikler

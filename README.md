@@ -6,6 +6,10 @@ English | [Türkçe](./README.tr.md)
 
 LogosTable is a desktop and web study workspace built with **Tauri + React + TypeScript + Tailwind CSS**. It brings together PDF books, Zotero articles, freehand & structured scratchpads, sticky Post-its, and Zotero-style cross-work tagging in a customizable multi-panel, multi-monitor layout.
 
+![LogosTable Workspace](./public/screenshots/screenshot.jpg)
+
+![LogosTable Multi-Panel View](./public/screenshots/screenshot2.jpg)
+
 ---
 
 ## Key Features

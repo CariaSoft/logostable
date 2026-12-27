@@ -39,7 +39,8 @@ LogosTable is a desktop and web study workspace built with **Tauri + React + Typ
 - **Multi-Work Scope (`In work` / `All works`):** Switch any of Scratchpad, Notes, Post-it, or Tags between the active PDF and all works in your workspace.
 - **Books & Articles + Zotero:** Cover-art book shelf, article cards, local PDF folder indexing, and Zotero CSL-JSON / SQLite import.
 
-### 4. Classic Menu Bar & Workspace Packaging
+### 4. Classic Menu Bar, Themes & Workspace Packaging
+- **Light & Dark Mode:** Instant switching between Light and Dark themes from the top toolbar (`Sun / Moon`), persisted across sessions.
 - **Classic Top Menu (`File | Insert | View | About`):** Icon-led dropdowns for saving/creating desks, importing/exporting packages, adding books/articles, toggling panels, switching `TR / EN`, viewing version info, and opening settings.
 - **Export & Packaging:** Open `.ltdesk` archives or export as **Linked** (lightweight) or **Packaged** (self-contained portable archive).
 - **Localization:** `.po`-based Turkish and English translations (`locales/tr.po`, `locales/en.po`).

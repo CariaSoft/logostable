@@ -39,7 +39,8 @@ LogosTable; **Tauri + React + TypeScript + Tailwind CSS** ile geliştirilmiş bi
 - **Çoklu Eser Kapsamı (`Eserde göster` / `Tüm eserlerde göster`):** Karalama, Notlar, Post-it ve Etiketler panellerinin başlığından tek tıkla yalnızca aktif eseri veya tüm eserleri görüntüleme.
 - **Kitaplar, Makaleler ve Zotero:** Kapak görselli kitap rafı, makale kartları, yerel PDF klasörü indeksleme/eşleştirme ve Zotero CSL-JSON / SQLite içe aktarma.
 
-### 4. Klasik Üst Menü ve Paketleme
+### 4. Klasik Üst Menü, Temalar ve Paketleme
+- **Aydınlık ve Karanlık Mod:** Üst araç çubuğundan tek tıkla **Aydınlık / Karanlık Mod** geçişi (oturumlar arasında hatırlanır).
 - **Klasik Menü Çubuğu (`Dosya | Ekle | Görünüm | Hakkında`):** İkonlu açılır menülerle çalışma masası kaydetme/oluşturma, paket açma/dışa aktarma, kitap/makale ekleme, panel açma/kapama, `TR / EN` dil değiştirme, sürüm bilgisi ve ayarlar.
 - **Dışa Aktarma ve Paketleme:** `.ltdesk` masa paketlerini açma; **Bağlantılı** (hafif) veya **Tümü Paketli** (taşınabilir arşiv) olarak dışa aktarma.
 - **Çoklu Dil Desteği:** `.po` tabanlı Türkçe ve İngilizce yerelleştirme (`locales/tr.po`, `locales/en.po`).

@@ -1,4 +1,4 @@
-English | [Türkçe](./README.tr.md)
+English | [Türkçe](./README.tr.md) | [简体中文](./README.zh-CN.md) *(UI `.po` coming soon)*
 
 # LogosTable
 
@@ -97,3 +97,10 @@ npm run tauri:build
 
 ## License
 See [LICENSE](./LICENSE).
+
+---
+
+## Keywords
+**English:** Research, Researcher, Author, Writer, Thesis, Dissertation, PhD, PhD Student, Master, Master Student, Editor, Editorial, Academic Reading, PDF Annotation, Zotero  
+**Türkçe:** Araştırma, Araştırmacı, Yazar, Tez, Doktora, Doktora Öğrencisi, Master, Yüksek Lisans, Master Öğrencisi, Editör, Editoryal  
+**中文:** 研究, 研究人员, 作者, 作家, 论文, 学位论文, 博士, 博士生, 硕士, 硕士生, 编辑, 学术编辑

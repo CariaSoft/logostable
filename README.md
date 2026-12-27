@@ -1,6 +1,7 @@
 # LogosTable
 
-> **Your Research. Your Ideas. Your Workspace.**  
+## Your Research. Your Ideas. Your Workspace.
+
 > A unified digital study desk for researchers, writers, academics, students, and editors.
 
 **LogosTable** is a customizable, multi-panel research and reading workspace that brings PDF books, academic articles, notes, quotations, annotations, visual sketches, and tags together in one environment.

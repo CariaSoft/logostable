@@ -1,6 +1,7 @@
 # LogosTable
 
-> **Araştırmanız. Fikirleriniz. Çalışma Alanınız.**  
+## Araştırmanız. Fikirleriniz. Çalışma Alanınız.
+
 > Araştırmacılar, yazarlar, akademisyenler, öğrenciler ve editörler için bütünleşik dijital çalışma masası.
 
 **LogosTable**, kitapları, akademik makaleleri, PDF belgelerini, notları, alıntıları, işaretlemeleri, görsel taslakları ve etiketleri tek bir özelleştirilebilir çalışma ortamında bir araya getirmeyi amaçlayan çok panelli bir araştırma ve okuma çalışma masasıdır.

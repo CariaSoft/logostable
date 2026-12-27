@@ -93,6 +93,7 @@ const POSTITS_STORAGE_KEY = "logostable.postits.v1";
 const SCRATCHPAD_TAGS_STORAGE_KEY = "logostable.scratchpad-tags.v1";
 const TAGS_RESET_KEY = "logostable.tags-reset-20261227.v1";
 const PANEL_SCOPE_STORAGE_KEY = "logostable.panel-scope.v1";
+const LANG_STORAGE_KEY = "logostable.lang.v1";
 
 function resetAllStoredTagsOnce() {
   try {
@@ -324,7 +325,14 @@ function loadWorkspace(): { workspace: WorkspaceState; failed: boolean } {
 }
 
 export function App() {
-  const [lang, setLang] = useState<"tr" | "en">("tr");
+  const [lang, setLang] = useState<"tr" | "en">(() => {
+    try {
+      const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
+      return saved === "en" ? "en" : "tr";
+    } catch {
+      return "tr";
+    }
+  });
   const [deskName, setDeskName] = useState<string>(() => {
     try {
       return window.localStorage.getItem(DESK_NAME_STORAGE_KEY) || DESK_NAME;
@@ -707,6 +715,14 @@ export function App() {
   }, [panelScope]);
 
   useEffect(() => {
+    try {
+      window.localStorage.setItem(LANG_STORAGE_KEY, lang);
+    } catch {
+      // Ignore storage errors.
+    }
+  }, [lang]);
+
+  useEffect(() => {
     const handleStorage = (event: StorageEvent) => {
       if (event.newValue === null) return;
       if (event.key === NOTES_STORAGE_KEY) {
@@ -746,6 +762,10 @@ export function App() {
       } else if (event.key === PANEL_SCOPE_STORAGE_KEY) {
         if (event.newValue === "work" || event.newValue === "all") {
           setPanelScope(event.newValue);
+        }
+      } else if (event.key === LANG_STORAGE_KEY) {
+        if (event.newValue === "tr" || event.newValue === "en") {
+          setLang(event.newValue);
         }
       }
     };

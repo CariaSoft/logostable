@@ -42,6 +42,22 @@ LogosTable; **Tauri + React + TypeScript + Tailwind CSS** ile geliştirilmiş bi
 
 ---
 
+## Çok Dilli Yapı (`.po` Çeviri Katkısı)
+LogosTable, yerelleştirme için standart `.po` dosyalarını (`locales/tr.po`, `locales/en.po`) kullanır ve `npm run locales:build` komutuyla derler.
+- **Uygulamayı kendi dilinizde yayınlamak ister misiniz?**
+  1. `locales/en.po` (veya `tr.po`) dosyasını `locales/<dil-kodu>.po` olarak kopyalayın (ör. `de.po`, `fr.po`, `es.po`, `ar.po`).
+  2. `msgstr` satırlarını kendi dilinize çevirin.
+  3. Güncellemeyi Pull Request olarak bize gönderin; kontrol edip tüm sürümlerde varsayılan dil desteği olarak ekleyelim!
+
+---
+
+## Eklentiler ve Yeni Entegrasyonlar (Mendeley, EndNote, BookOrbit vb.)
+LogosTable şu anda **Zotero** entegrasyonu ile gelir; ancak **Mendeley**, **EndNote**, **BookOrbit**, **Calibre**, **Obsidian** gibi diğer referans ve kitap platformları da eklenti/entegrasyon olarak eklenebilir.
+- **Özellik / entegrasyon talep edin:** İhtiyaç duyduğunuz özellikleri Issue açarak paylaşın, uygun olanları çekirdeğe ekleyelim.
+- **Eklenti olarak geliştirin:** Entegrasyonu eklenti/modül olarak geliştirip Pull Request ile gönderin; güvenlik açığı ve kod kalitesi açısından kontrol edip onayladıktan sonra resmi sürümde yayınlayalım.
+
+---
+
 ## Teknoloji Yığını
 - **Arayüz:** React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
 - **PDF Motoru:** `pdfjs-dist` + `pdf-lib`

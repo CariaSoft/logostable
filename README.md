@@ -42,6 +42,22 @@ LogosTable is a desktop and web study workspace built with **Tauri + React + Typ
 
 ---
 
+## Multi-Language Support (`.po` Translations)
+LogosTable uses standard GNU gettext `.po` files for localization (`locales/tr.po`, `locales/en.po`), compiled via `npm run locales:build`.
+- **Want LogosTable in your language?**
+  1. Copy `locales/en.po` to `locales/<your-lang>.po` (e.g. `de.po`, `fr.po`, `es.po`, `ar.po`).
+  2. Translate the `msgstr` entries in your language.
+  3. Open a Pull Request — once reviewed, we will include it as built-in default language support across all releases!
+
+---
+
+## Plugins & Third-Party Integrations (Mendeley, EndNote, BookOrbit, etc.)
+LogosTable currently includes built-in **Zotero** integration, and we want to expand the ecosystem with community plugins and integrations (for example **Mendeley**, **EndNote**, **BookOrbit**, **Calibre**, **Obsidian**, or other reference and book platforms).
+- **Suggest an integration:** Open an Issue describing the workflow and features you need so we can plan and build it.
+- **Contribute a plugin:** Implement the integration and submit a Pull Request. Every submission goes through a security and code-quality review before being merged and published.
+
+---
+
 ## Tech Stack
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
 - **PDF Engine:** `pdfjs-dist` + `pdf-lib`

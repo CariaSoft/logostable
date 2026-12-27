@@ -1,6 +1,6 @@
 # LogosTable
 
-## Araştırmanız. Fikirleriniz. Çalışma Alanınız.
+## Sizin Araştırmanız. Sizin Fikirleriniz. Sizin Çalışma Alanınız.
 
 > Araştırmacılar, yazarlar, akademisyenler, öğrenciler ve editörler için bütünleşik dijital çalışma masası.
 

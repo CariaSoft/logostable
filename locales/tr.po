@@ -186,3 +186,399 @@ msgstr "Zotero veritabanı okunamadı; son kaydedilen anlık görüntü kullanı
 msgid "zotero.items_loaded"
 msgstr "{count} Zotero kaydı yüklendi."
 
+msgid "topbar.zoom"
+msgstr "Yakınlaştır / Uzaklaştır"
+
+msgid "topbar.zoom_in"
+msgstr "Yakınlaştır"
+
+msgid "topbar.zoom_out"
+msgstr "Uzaklaştır"
+
+msgid "topbar.zoom_reset"
+msgstr "Ekrana sığdır"
+
+msgid "library.add_books"
+msgstr "Kitap ekle (+)"
+
+msgid "library.add_articles"
+msgstr "Makale ekle (+)"
+
+msgid "library.empty_books"
+msgstr "Henüz kitap eklenmedi. Üstteki +K veya aşağıdaki düğmeyle çoklu PDF ekleyebilirsiniz."
+
+msgid "library.empty_articles"
+msgstr "Henüz makale eklenmedi. Üstteki +M veya aşağıdaki düğmeyle çoklu PDF ekleyebilirsiniz."
+
+msgid "library.remove"
+msgstr "Kaldır"
+
+msgid "library.edit"
+msgstr "Künyeyi düzenle"
+
+msgid "library.super_title"
+msgstr "Üst bilgi"
+
+msgid "library.title"
+msgstr "Kitap adı"
+
+msgid "library.subtitle"
+msgstr "Alt bilgi"
+
+msgid "library.author"
+msgstr "Yazar adı"
+
+msgid "library.publisher"
+msgstr "Yayınevi"
+
+msgid "library.change_cover"
+msgstr "Kapak görseli seç"
+
+msgid "library.save"
+msgstr "Kaydet"
+
+msgid "library.cancel"
+msgstr "İptal"
+
+msgid "topbar.settings"
+msgstr "Ayarlar"
+
+msgid "settings.title"
+msgstr "Ayarlar ve Kütüphane Kaynakları"
+
+msgid "settings.close"
+msgstr "Kapat"
+
+msgid "settings.zotero_section"
+msgstr "Zotero Katalog Aktarımı"
+
+msgid "settings.zotero_hint"
+msgstr "Zotero'da Dosya -> Kitaplığı Dışa Aktar -> CSL JSON seçip buradan yükleyebilirsiniz."
+
+msgid "settings.import_zotero_json"
+msgstr "Zotero JSON Yükle"
+
+msgid "settings.load_zotero_sqlite"
+msgstr "zotero.sqlite Aç (Masaüstü)"
+
+msgid "settings.zotero_loaded_count"
+msgstr "Yüklü Zotero kaydı: {count}"
+
+msgid "settings.catalog_url_label"
+msgstr "Özel Katalog / JSON URL (İsteğe Bağlı)"
+
+msgid "settings.catalog_url_placeholder"
+msgstr "https://..."
+
+msgid "settings.fetch_catalog"
+msgstr "URL'den Çek"
+
+msgid "settings.fetching"
+msgstr "Çekiliyor..."
+
+msgid "settings.save_url"
+msgstr "URL Kaydet"
+
+msgid "settings.backup_section"
+msgstr "Masa Kütüphanesi JSON Yedeği"
+
+msgid "settings.export_library_json"
+msgstr "Kitap ve Makaleleri JSON İndir ({count})"
+
+msgid "zotero.search_placeholder"
+msgstr "Zotero'da makale veya yazar ara..."
+
+msgid "zotero.add_to_desk"
+msgstr "Masaya ekle"
+
+msgid "zotero.added"
+msgstr "Masada"
+
+msgid "zotero.attach_pdf"
+msgstr "PDF bağla"
+
+msgid "settings.pdf_folder_section"
+msgstr "Zotero / PDF Klasörü (Otomatik Eşleştirme)"
+
+msgid "settings.pdf_folder_hint"
+msgstr "Zotero'da Düzenle -> Ayarlar -> Gelişmiş -> Dosyalar ve Klasörler -> Veri Dizinini Göster içindeki 'storage' klasörünü seçin."
+
+msgid "settings.select_pdf_folder"
+msgstr "PDF Klasörü Seç (storage)"
+
+msgid "settings.pdf_folder_count"
+msgstr "İndekslenen PDF sayısı: {count}"
+
+msgid "settings.pdf_folder_empty"
+msgstr "Seçilen klasörde PDF dosyası bulunamadı."
+
+msgid "settings.pdf_folder_done"
+msgstr "{indexed} PDF indekslendi, {attached} makaleye otomatik bağlandı."
+
+msgid "mode.scratchpad"
+msgstr "Karalama"
+
+msgid "mode.notes"
+msgstr "Notlar"
+
+msgid "mode.postit"
+msgstr "Post-it"
+
+msgid "mode.books"
+msgstr "Kitaplar"
+
+msgid "mode.articles"
+msgstr "Makaleler"
+
+msgid "mode.tags"
+msgstr "Etiketler"
+
+msgid "mode.multimedia"
+msgstr "Multimedya"
+
+msgid "mode.calendar"
+msgstr "Takvim"
+
+msgid "mode.schedule"
+msgstr "Ders Programı"
+
+msgid "mode.tasks"
+msgstr "Görevler"
+
+msgid "topbar.save_desk"
+msgstr "Çalışma masasını kaydet"
+
+msgid "topbar.new_desk"
+msgstr "Yeni çalışma masası yarat"
+
+msgid "topbar.new_desk_placeholder"
+msgstr "Masa adı..."
+
+msgid "topbar.create"
+msgstr "Oluştur"
+
+msgid "topbar.desk_saved"
+msgstr "Çalışma masası kaydedildi."
+
+msgid "pdf.close_tab"
+msgstr "Sekmeyi kapat"
+
+msgid "notes.kind_note"
+msgstr "Not"
+
+msgid "notes.kind_quote"
+msgstr "Alıntı"
+
+msgid "notes.kind_quote_note"
+msgstr "Alıntı + Not"
+
+msgid "dock.collapse_left"
+msgstr "Sol dock'u daralt"
+
+msgid "dock.expand_left"
+msgstr "Sol dock'u genişlet"
+
+msgid "dock.move_left"
+msgstr "Sol panele taşı"
+
+msgid "dock.move_right"
+msgstr "Sağ panele taşı"
+
+msgid "settings.tab_general"
+msgstr "Genel"
+
+msgid "settings.tab_appearance"
+msgstr "Görünüm"
+
+msgid "settings.view_layout_title"
+msgstr "Notlar ve Karalamalar Yerleşimi"
+
+msgid "settings.layout_single"
+msgstr "Tek panelde görünsün (Notlar + Karalamalar bir arada)"
+
+msgid "settings.layout_separate"
+msgstr "Kendi panellerinde görünsün (Sağ / Sol bağımsız)"
+
+msgid "settings.layout_auto"
+msgstr "Otomatik (Tek sayfada bir arada, çift sayfada her sayfanın kendi yanında)"
+
+msgid "scratchpad.pen"
+msgstr "Kalem"
+
+msgid "scratchpad.eraser"
+msgstr "Silgi"
+
+msgid "scratchpad.undo"
+msgstr "Geri al"
+
+msgid "scratchpad.clear"
+msgstr "Tuvali temizle"
+
+msgid "scratchpad.empty_hint"
+msgstr "Bu sayfa için serbest çizim veya karalama yapın..."
+
+msgid "pdf.tool_cursor"
+msgstr "Metin seçimi"
+
+msgid "pdf.tool_underline"
+msgstr "Altını çiz"
+
+msgid "pdf.tool_strike"
+msgstr "Üstünü çiz"
+
+msgid "pdf.tool_highlight"
+msgstr "Fosforlu boya"
+
+msgid "pdf.tool_pen"
+msgstr "Serbest çiz"
+
+msgid "pdf.tool_pin"
+msgstr "Renk ve kalınlığı sabitle"
+
+msgid "pdf.tool_undo"
+msgstr "Çizimi geri al"
+
+msgid "tags.search_placeholder"
+msgstr "Etiket ara..."
+
+msgid "tags.new_placeholder"
+msgstr "Yeni etiket..."
+
+msgid "tags.add"
+msgstr "Etiket ekle"
+
+msgid "tags.no_color"
+msgstr "Normal"
+
+msgid "tags.empty"
+msgstr "Henüz etiket yok."
+
+msgid "pdf.save_to_disk"
+msgstr "Notlu PDF'i Kaydet / İndir"
+
+msgid "notes.filter_all"
+msgstr "Tümü"
+
+msgid "notes.filter_quotes"
+msgstr "Alıntılar"
+
+msgid "notes.filter_notes"
+msgstr "Notlar"
+
+msgid "notes.edit"
+msgstr "Düzenle"
+
+msgid "notes.delete"
+msgstr "Sil"
+
+msgid "notes.comment_placeholder"
+msgstr "Yorumun (isteğe bağlı)..."
+
+msgid "pdf.left_short"
+msgstr "Sol"
+
+msgid "pdf.right_short"
+msgstr "Sağ"
+
+msgid "pdf.save_quote"
+msgstr "Alıntı Ekle"
+
+msgid "pdf.quote_plus_note"
+msgstr "Alıntı + Not"
+
+msgid "scope.in_work"
+msgstr "Eserde göster"
+
+msgid "scope.all_works"
+msgstr "Tüm eserlerde göster"
+
+msgid "postit.placeholder"
+msgstr "Post-it notu yaz..."
+
+msgid "postit.add"
+msgstr "Post-it ekle"
+
+msgid "postit.empty"
+msgstr "Henüz Post-it yok."
+
+msgid "postit.delete"
+msgstr "Sil"
+
+msgid "postit.edit"
+msgstr "Düzenle"
+
+msgid "scratchpad.all_empty"
+msgstr "Henüz kaydedilmiş karalama yok."
+
+msgid "scratchpad.current_page"
+msgstr "Aktif sayfa"
+
+msgid "tags.postits"
+msgstr "Post-it'ler"
+
+msgid "tags.no_results"
+msgstr "Bu etikete ait eşleşen kayıt bulunamadı."
+
+msgid "tags.try_all_works"
+msgstr "Tüm eserlerde göster"
+
+msgid "menu.file"
+msgstr "Dosya"
+
+msgid "menu.insert"
+msgstr "Ekle"
+
+msgid "menu.view"
+msgstr "Görünüm"
+
+msgid "menu.about"
+msgstr "Hakkında"
+
+msgid "menu.panels"
+msgstr "Paneller"
+
+msgid "menu.left_panel"
+msgstr "Sol Panel"
+
+msgid "menu.right_panel"
+msgstr "Sağ Panel"
+
+msgid "menu.language"
+msgstr "Dil Değiştir"
+
+msgid "menu.version"
+msgstr "Sürüm No"
+
+msgid "scratchpad.freehand"
+msgstr "Serbest Çizim"
+
+msgid "scratchpad.frames"
+msgstr "Çerçeveler"
+
+msgid "frames.rect"
+msgstr "Dikdörtgen / Kare"
+
+msgid "frames.oval"
+msgstr "Daire / Oval"
+
+msgid "frames.bg_color"
+msgstr "Arka plan rengi"
+
+msgid "frames.text_color"
+msgstr "Yazı rengi"
+
+msgid "frames.bold"
+msgstr "Kalın"
+
+msgid "frames.italic"
+msgstr "İtalik"
+
+msgid "frames.case"
+msgstr "Büyük / Küçük harf"
+
+msgid "frames.empty_hint"
+msgstr "Çerçeve çizmek için sürükleyin veya tıklayın..."
+
+msgid "frames.placeholder"
+msgstr "Metin yaz..."
+

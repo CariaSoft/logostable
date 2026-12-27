@@ -86,3 +86,47 @@ export async function appendPdfTextAnnotation(
 
   return pdfDoc.save();
 }
+
+export interface ExtractedPdfAnnotation {
+  page: number;
+  text: string;
+  subtype: string;
+  anchorYRatio?: number;
+}
+
+export async function extractPdfAnnotations(
+  document: PDFDocumentProxy,
+): Promise<ExtractedPdfAnnotation[]> {
+  const results: ExtractedPdfAnnotation[] = [];
+  for (let pageNumber = 1; pageNumber <= document.numPages; pageNumber += 1) {
+    const page = await document.getPage(pageNumber);
+    const viewport = page.getViewport({ scale: 1 });
+    const annotations = await page.getAnnotations();
+    for (const annot of annotations as Array<Record<string, unknown>>) {
+      const contentsObj = annot.contentsObj as { str?: unknown } | undefined;
+      const rawText =
+        typeof contentsObj?.str === "string"
+          ? contentsObj.str
+          : typeof annot.contents === "string"
+            ? annot.contents
+            : "";
+      const text = rawText.trim();
+      if (!text) continue;
+
+      const subtype =
+        typeof annot.subtype === "string" ? annot.subtype : "Text";
+      let anchorYRatio: number | undefined;
+      if (Array.isArray(annot.rect) && annot.rect.length >= 4 && viewport.height > 0) {
+        const yTop = Number(annot.rect[3]);
+        if (Number.isFinite(yTop)) {
+          anchorYRatio = Math.min(
+            0.96,
+            Math.max(0.02, 1 - yTop / viewport.height),
+          );
+        }
+      }
+      results.push({ page: pageNumber, text, subtype, anchorYRatio });
+    }
+  }
+  return results;
+}

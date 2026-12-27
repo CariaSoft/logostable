@@ -1,18 +1,78 @@
-English | [Turkish](./README.tr.md)
+English | [Türkçe](./README.tr.md)
 
 # Logos Table
-> Multi-source reading & 3D study desk
 
-Local-first desktop workspace (Tauri + React + TypeScript + Tailwind) for combining books, Zotero articles, multimedia, and 10-screen study layouts, with dual-saved PDF annotations, locked workspaces, and `.po` localization (`en.po`, `tr.po`).
+> **Local-first multi-source reading, annotation, and multi-monitor study desk**
 
-## Features (Planned)
-- **10-Screen Workspace Presets:** Dual-page PDF spread (`PDF SOL / PDF SAĞ`) with switchable right panels and locked Photoshop/InDesign-style layouts.
-- **Multi-Monitor Windows:** Tear off panels into independent OS windows across monitors.
-- **Dual-Saved PDF Notes:** Save highlights and notes both to the desk and as standard annotations inside the original PDF (with backup/snapshot protection).
-- **Zotero Integration:** Read-only metadata and tag import.
-- **Export & Packaging:** Choose between **Linked** (lightweight) and **Packaged** (InDesign-style portable archive).
+Logos Table is a desktop and web study workspace built with **Tauri + React + TypeScript + Tailwind CSS**. It brings together PDF books, Zotero articles, freehand & structured scratchpads, sticky Post-its, and Zotero-style cross-work tagging in a customizable multi-panel, multi-monitor layout.
 
-## Quick Start (Contributors)
+---
+
+## Key Features
+
+### 1. Dual-Page PDF Reader & In-Page Annotations
+- **Single & Double Spread Views:** Read in single-page or book-style dual-page spread (`PDF LEFT / PDF RIGHT`) with zoom controls, a bottom page scrubber, and multi-tab PDF switching.
+- **PDF Drawing & Markup Toolbar:** Underline, strikethrough, highlight, freehand pen, eraser, custom color swatches, undo, and a **Post-it** placement tool.
+- **Draggable Page Icons:** Quote, Note, and Post-it icons appear directly on the PDF page at their saved `(X%, Y%)` coordinates, can be repositioned via drag-and-drop, and clicking an icon opens and highlights the corresponding item in its panel.
+- **Dual-Saved Notes:** Save annotations both to your workspace and into the PDF (with backup protection in the desktop app).
+
+### 2. Modular Docks & Multi-Monitor Support
+- **Flexible Left & Right Docks:** Drag panel icons between the left and right docks, resize panels, or collapse them to maximize reading space.
+- **Detachable Windows (`↗`):** Tear off any panel (e.g., Scratchpad on your left monitor, PDFs on your center monitor, Tags or Post-its on your right monitor) into independent windows with live cross-window sync (`BroadcastChannel` + `localStorage`).
+- **Resolution-Aware Sizing:** Panel widths automatically adapt to your screen resolution (laptop, `1920×1080`, `2560×1440`, etc.).
+
+### 3. Study & Research Panels
+- **Scratchpad (`Karalama`):**
+  - **Freehand Drawing:** Per-work, per-page canvas with pen, eraser, color presets, line widths, undo, and confirmation-protected clear.
+  - **Frames (`Çerçeveler`):** Draw, move, and resize rectangles/squares and circles/ovals; edit text inline with a mini rich-text toolbar (background color, text color, font size, bold, italic, upper/lowercase toggle) and confirmation-protected delete.
+  - Supports `#tags` per page and an **All Works** visual gallery.
+- **Notes & Quotes (`Notlar`):** Filter by All / Quotes / Notes, edit inline, tag items, and jump directly to the exact work and page.
+- **Post-its (`Post-it`):** Color-coded sticky notes (`amber`, `rose`, `sky`, `emerald`, `violet`) with `#tags`, page & `(X%, Y%)` coordinates, PDF pin sync, and delete confirmation.
+- **Tags (`Etiketler`):**
+  - Zotero-style tag cloud with special color indicators and normalized tag formatting (strips leading `#`, converts multi-word tags to sentence case).
+  - Category filter rail (**Quotes**, **Notes**, **Post-its**, **Scratchpad**).
+  - Clicking a tag lists numbered results grouped under **Notes**, **Quotes**, **Post-its**, and **Scratchpad**; clicking any result opens the target work, page, and panel.
+- **Multi-Work Scope (`In work` / `All works`):** Switch any of Scratchpad, Notes, Post-it, or Tags between the active PDF and all works in your workspace.
+- **Books & Articles + Zotero:** Cover-art book shelf, article cards, local PDF folder indexing, and Zotero CSL-JSON / SQLite import.
+
+### 4. Classic Menu Bar & Workspace Packaging
+- **Classic Top Menu (`File | Insert | View | About`):** Icon-led dropdowns for saving/creating desks, importing/exporting packages, adding books/articles, toggling panels, switching `TR / EN`, viewing version info, and opening settings.
+- **Export & Packaging:** Open `.ltdesk` archives or export as **Linked** (lightweight) or **Packaged** (self-contained portable archive).
+- **Localization:** `.po`-based Turkish and English translations (`locales/tr.po`, `locales/en.po`).
+
+---
+
+## Tech Stack
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
+- **PDF Engine:** `pdfjs-dist` + `pdf-lib`
+- **Desktop Runtime:** Tauri v2 (Rust)
+
+---
+
+## Quick Start (Development)
+
 ```bash
-git clone [https://github.com/CariaSoft/logostable.git](https://github.com/CariaSoft/logostable.git)
+git clone https://github.com/CariaSoft/logostable.git
 cd logostable
+npm install
+npm run dev
+```
+
+### Build & Desktop Commands
+```bash
+# Compile .po locales, type-check, and build web bundle
+npm run build
+
+# Run Tauri desktop app in development
+npm run tauri:dev
+
+# Build Tauri desktop binary
+npm run tauri:build
+```
+
+> **Windows PowerShell note:** If `npm.ps1` is blocked by execution policy, use `npm.cmd` (e.g., `npm.cmd run build`).
+
+---
+
+## License
+See [LICENSE](./LICENSE).

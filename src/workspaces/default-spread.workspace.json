@@ -8,8 +8,8 @@
   "activeScreenId": 2,
   "panels": {
     "topBar": { "visible": true, "autoHide": false },
-    "left": { "visible": true, "widthPx": 280, "autoHide": false },
-    "right": { "visible": true, "widthPx": 340, "autoHide": false },
+    "left": { "visible": true, "widthPx": 340, "autoHide": false },
+    "right": { "visible": true, "widthPx": 400, "autoHide": false },
     "bottom": { "visible": true, "heightPx": 48, "autoHideOnHover": true }
   },
   "detachedWindows": []

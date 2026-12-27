@@ -1,21 +1,78 @@
-
-#### 2. `README.tr.md`
-```markdown
-[English](./README.md) | Turkish
+[English](./README.md) | Türkçe
 
 # Logos Table
-> Çok kaynaklı okuma ve 3D çalışma masası
 
-Kitapları, Zotero makalelerini, multimedya kaynaklarını ve 10 ekranlı çalışma yerleşimlerini bir araya getiren; çift yönlü PDF not kaydı, kilitli çalışma alanları ve `.po` çoklu dil desteği (`en.po`, `tr.po`) sunan yerel masaüstü uygulaması (Tauri + React + TypeScript + Tailwind).
+> **Yerel öncelikli çok kaynaklı okuma, not alma ve çoklu monitör çalışma masası**
 
-## Öne Çıkan Özellikler (Planlanan)
-- **10 Ekranlı Yerleşim Profilleri:** Ortada çift sayfa PDF, değişen sağ paneller ve Photoshop/InDesign benzeri kilitli çalışma alanları.
-- **Çoklu Monitör:** Panelleri ayrı pencerelere koparıp diğer ekranlara taşıma.
-- **Çift Yönlü PDF Notları:** Not ve vurguları hem çalışma masasına hem de standart PDF notları olarak orijinal dosyaya kaydetme (yedek/snapshot korumalı).
-- **Zotero Bağlantısı:** Künye ve etiketleri salt okunur aktarma.
-- **Dışa Aktarma ve Paketleme:** **Bağlantılı** (hafif) veya **Tümü Paketli** (InDesign mantığıyla taşınabilir arşiv) seçimi.
+Logos Table; **Tauri + React + TypeScript + Tailwind CSS** ile geliştirilmiş bir masaüstü ve web çalışma masasıdır. PDF kitapları, Zotero makalelerini, serbest ve çerçeveli karalama alanlarını, koordinatlı Post-it'leri ve Zotero tarzı çapraz etiketlemeyi çoklu panel ve çoklu monitör desteğiyle bir araya getirir.
+
+---
+
+## Öne Çıkan Özellikler
+
+### 1. Çift Sayfa PDF Okuyucu ve Sayfa İçi İşaretleme
+- **Tek Sayfa ve Çift Sayfa Görünümü:** Kitap düzeninde çift sayfa (`PDF SOL / PDF SAĞ`) veya tek sayfa okuma, yakınlaştırma kontrolleri, alt sayfa gezgini ve çoklu PDF sekmesi desteği.
+- **PDF Çizim ve İşaretleme Çubuğu:** Altını çizme, üstünü çizme, fosforlu vurgulama, serbest kalem, silgi, özel renk paleti, geri alma ve **Post-it** yerleştirme aracı.
+- **Sürükle-Bırak Sayfa İkonları:** Alıntı, Not ve Post-it ikonları PDF sayfası üzerinde kayıtlı `(X%, Y%)` koordinatlarında görünür; sürükle-bırak ile taşınabilir ve tıklandığında ilgili paneldeki kartı açıp vurgular.
+- **Çift Yönlü Not Kaydı:** Not ve alıntılar hem çalışma masasına hem de PDF içine (masaüstü uygulamasında yedek korumalı olarak) kaydedilir.
+
+### 2. Modüler Paneller ve Çoklu Monitör Desteği
+- **Esnek Sol ve Sağ Paneller:** Panel ikonlarını sürükle-bırak ile sol ve sağ kenar arasında taşıyabilir, panel genişliğini ayarlayabilir veya daraltabilirsiniz.
+- **Ayrı Pencerede Açma (`↗`):** Herhangi bir paneli (ör. sol ekranda Karalama, orta ekranda PDF'ler, sağ ekranda Etiketler veya Post-it) bağımsız bir pencereye ayırıp farklı monitörlerde eşzamanlı kullanabilirsiniz (`BroadcastChannel` + `localStorage` canlı senkronizasyonu).
+- **Ekran Çözünürlüğüne Uyumlu Boyutlandırma:** Paneller pencere ve ekran çözünürlüğüne göre (dizüstü, `1920×1080`, `2560×1440` vb.) otomatik ölçeklenir.
+
+### 3. Çalışma ve Araştırma Panelleri
+- **Karalama (`Scratchpad`):**
+  - **Serbest Çizim:** Eser ve sayfa bazlı kalem, silgi, renk, kalınlık, geri alma ve onaylı temizleme.
+  - **Çerçeveler:** Dikdörtgen/kare ve daire/oval alanlar çizme, taşıma, yeniden boyutlandırma; arka plan rengi, yazı rengi, font boyutu, kalın, italik ve büyük/küçük harf dönüştürme araç çubuğu ile çerçeve içi metin düzenleme ve onaylı silme.
+  - Her sayfa için `#etiket` desteği ve **Tüm eserlerde göster** galeri görünümü.
+- **Notlar ve Alıntılar:** Tümü / Alıntılar / Notlar filtreleri, satır içi düzenleme, etiketleme ve doğrudan ilgili eserin sayfasına atlama.
+- **Post-it:** Renkli yapışkan notlar (`sarı`, `pembe`, `mavi`, `yeşil`, `mor`), `#etiket` desteği, PDF sayfa ve `(X%, Y%)` koordinatı, PDF ile çift yönlü senkronizasyon ve onaylı silme.
+- **Etiketler (`Tags`):**
+  - Zotero tarzı sade etiket görünümü, özel önemli etiketler için renkli daireler ve otomatik yazım standardı (baştaki `#` işaretini kaldırır, çok kelimeli etiketleri cümle düzenine çevirir).
+  - Kenar şeridinde kategori ikonları (**Alıntılar**, **Notlar**, **Post-it'ler**, **Karalama**).
+  - Bir etikete tıklandığında sonuçlar **Notlar**, **Alıntılar**, **Post-it'ler** ve **Karalama** ara başlıklarıyla numaralı (`1., 2., 3...`) olarak listelenir; bir sonuca tıklandığında ilgili eser, sayfa ve panel otomatik açılır.
+- **Çoklu Eser Kapsamı (`Eserde göster` / `Tüm eserlerde göster`):** Karalama, Notlar, Post-it ve Etiketler panellerinin başlığından tek tıkla yalnızca aktif eseri veya tüm eserleri görüntüleme.
+- **Kitaplar, Makaleler ve Zotero:** Kapak görselli kitap rafı, makale kartları, yerel PDF klasörü indeksleme/eşleştirme ve Zotero CSL-JSON / SQLite içe aktarma.
+
+### 4. Klasik Üst Menü ve Paketleme
+- **Klasik Menü Çubuğu (`Dosya | Ekle | Görünüm | Hakkında`):** İkonlu açılır menülerle çalışma masası kaydetme/oluşturma, paket açma/dışa aktarma, kitap/makale ekleme, panel açma/kapama, `TR / EN` dil değiştirme, sürüm bilgisi ve ayarlar.
+- **Dışa Aktarma ve Paketleme:** `.ltdesk` masa paketlerini açma; **Bağlantılı** (hafif) veya **Tümü Paketli** (taşınabilir arşiv) olarak dışa aktarma.
+- **Çoklu Dil Desteği:** `.po` tabanlı Türkçe ve İngilizce yerelleştirme (`locales/tr.po`, `locales/en.po`).
+
+---
+
+## Teknoloji Yığını
+- **Arayüz:** React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
+- **PDF Motoru:** `pdfjs-dist` + `pdf-lib`
+- **Masaüstü Altyapısı:** Tauri v2 (Rust)
+
+---
 
 ## Kurulum (Geliştiriciler İçin)
+
 ```bash
-git clone [https://github.com/CariaSoft/logostable.git](https://github.com/CariaSoft/logostable.git)
+git clone https://github.com/CariaSoft/logostable.git
 cd logostable
+npm install
+npm run dev
+```
+
+### Derleme ve Masaüstü Komutları
+```bash
+# .po dil dosyalarını derle, tip kontrolü yap ve web paketini oluştur
+npm run build
+
+# Tauri masaüstü uygulamasını geliştirme modunda başlat
+npm run tauri:dev
+
+# Tauri masaüstü kurulum paketini derle
+npm run tauri:build
+```
+
+> **Windows PowerShell notu:** `npm.ps1` yürütme ilkesi tarafından engelleniyorsa `npm.cmd` kullanabilirsiniz (ör. `npm.cmd run build`).
+
+---
+
+## Lisans
+Detaylar için [LICENSE](./LICENSE) dosyasına bakın.

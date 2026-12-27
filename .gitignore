@@ -22,3 +22,23 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local backups, docs, personal library exports & workspace packages
+backup/
+docs/
+*.ltdesk
+*.pdf
+
+# Secrets, environment & local databases
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.db
+
+# Tauri / Rust build artifacts
+src-tauri/target/

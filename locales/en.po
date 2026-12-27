@@ -185,3 +185,399 @@ msgstr "Zotero database could not be read; using the last saved snapshot."
 
 msgid "zotero.items_loaded"
 msgstr "Loaded {count} Zotero items."
+
+msgid "topbar.zoom"
+msgstr "Zoom"
+
+msgid "topbar.zoom_in"
+msgstr "Zoom in"
+
+msgid "topbar.zoom_out"
+msgstr "Zoom out"
+
+msgid "topbar.zoom_reset"
+msgstr "Fit to screen"
+
+msgid "library.add_books"
+msgstr "Add books (+)"
+
+msgid "library.add_articles"
+msgstr "Add articles (+)"
+
+msgid "library.empty_books"
+msgstr "No books added yet. Use +K above or the button below to add multiple PDFs."
+
+msgid "library.empty_articles"
+msgstr "No articles added yet. Use +M above or the button below to add multiple PDFs."
+
+msgid "library.remove"
+msgstr "Remove"
+
+msgid "library.edit"
+msgstr "Edit metadata"
+
+msgid "library.super_title"
+msgstr "Super-title"
+
+msgid "library.title"
+msgstr "Book title"
+
+msgid "library.subtitle"
+msgstr "Subtitle"
+
+msgid "library.author"
+msgstr "Author"
+
+msgid "library.publisher"
+msgstr "Publisher"
+
+msgid "library.change_cover"
+msgstr "Choose cover image"
+
+msgid "library.save"
+msgstr "Save"
+
+msgid "library.cancel"
+msgstr "Cancel"
+
+msgid "topbar.settings"
+msgstr "Settings"
+
+msgid "settings.title"
+msgstr "Settings & Library Sources"
+
+msgid "settings.close"
+msgstr "Close"
+
+msgid "settings.zotero_section"
+msgstr "Zotero Catalog Import"
+
+msgid "settings.zotero_hint"
+msgstr "In Zotero, choose File -> Export Library -> CSL JSON and load it here."
+
+msgid "settings.import_zotero_json"
+msgstr "Load Zotero JSON"
+
+msgid "settings.load_zotero_sqlite"
+msgstr "Open zotero.sqlite (Desktop)"
+
+msgid "settings.zotero_loaded_count"
+msgstr "Loaded Zotero records: {count}"
+
+msgid "settings.catalog_url_label"
+msgstr "Custom Catalog / JSON URL (Optional)"
+
+msgid "settings.catalog_url_placeholder"
+msgstr "https://..."
+
+msgid "settings.fetch_catalog"
+msgstr "Fetch URL"
+
+msgid "settings.fetching"
+msgstr "Fetching..."
+
+msgid "settings.save_url"
+msgstr "Save URL"
+
+msgid "settings.backup_section"
+msgstr "Desk Library JSON Backup"
+
+msgid "settings.export_library_json"
+msgstr "Download Books & Articles JSON ({count})"
+
+msgid "zotero.search_placeholder"
+msgstr "Search Zotero articles or authors..."
+
+msgid "zotero.add_to_desk"
+msgstr "Add to desk"
+
+msgid "zotero.added"
+msgstr "On desk"
+
+msgid "zotero.attach_pdf"
+msgstr "Attach PDF"
+
+msgid "settings.pdf_folder_section"
+msgstr "Zotero / PDF Folder (Auto-Match)"
+
+msgid "settings.pdf_folder_hint"
+msgstr "In Zotero, open Edit -> Settings -> Advanced -> Files and Folders -> Show Data Directory and pick the 'storage' folder."
+
+msgid "settings.select_pdf_folder"
+msgstr "Select PDF Folder (storage)"
+
+msgid "settings.pdf_folder_count"
+msgstr "Indexed PDFs: {count}"
+
+msgid "settings.pdf_folder_empty"
+msgstr "No PDF files found in the selected folder."
+
+msgid "settings.pdf_folder_done"
+msgstr "Indexed {indexed} PDFs, automatically attached to {attached} articles."
+
+msgid "mode.scratchpad"
+msgstr "Scratchpad"
+
+msgid "mode.notes"
+msgstr "Notes"
+
+msgid "mode.postit"
+msgstr "Post-it"
+
+msgid "mode.books"
+msgstr "Books"
+
+msgid "mode.articles"
+msgstr "Articles"
+
+msgid "mode.tags"
+msgstr "Tags"
+
+msgid "mode.multimedia"
+msgstr "Multimedia"
+
+msgid "mode.calendar"
+msgstr "Calendar"
+
+msgid "mode.schedule"
+msgstr "Schedule"
+
+msgid "mode.tasks"
+msgstr "Tasks"
+
+msgid "topbar.save_desk"
+msgstr "Save workspace"
+
+msgid "topbar.new_desk"
+msgstr "Create new workspace"
+
+msgid "topbar.new_desk_placeholder"
+msgstr "Desk name..."
+
+msgid "topbar.create"
+msgstr "Create"
+
+msgid "topbar.desk_saved"
+msgstr "Workspace saved."
+
+msgid "pdf.close_tab"
+msgstr "Close tab"
+
+msgid "notes.kind_note"
+msgstr "Note"
+
+msgid "notes.kind_quote"
+msgstr "Quote"
+
+msgid "notes.kind_quote_note"
+msgstr "Quote + Note"
+
+msgid "dock.collapse_left"
+msgstr "Collapse left dock"
+
+msgid "dock.expand_left"
+msgstr "Expand left dock"
+
+msgid "dock.move_left"
+msgstr "Move to left dock"
+
+msgid "dock.move_right"
+msgstr "Move to right dock"
+
+msgid "settings.tab_general"
+msgstr "General"
+
+msgid "settings.tab_appearance"
+msgstr "Appearance"
+
+msgid "settings.view_layout_title"
+msgstr "Notes & Scratchpad Layout"
+
+msgid "settings.layout_single"
+msgstr "Show in a single panel (Notes + Scratchpad together)"
+
+msgid "settings.layout_separate"
+msgstr "Show in separate panels (Left / Right independent)"
+
+msgid "settings.layout_auto"
+msgstr "Automatic (Combined in single page, side-by-side per page in double spread)"
+
+msgid "scratchpad.pen"
+msgstr "Pen"
+
+msgid "scratchpad.eraser"
+msgstr "Eraser"
+
+msgid "scratchpad.undo"
+msgstr "Undo"
+
+msgid "scratchpad.clear"
+msgstr "Clear canvas"
+
+msgid "scratchpad.empty_hint"
+msgstr "Draw or sketch freely for this page..."
+
+msgid "pdf.tool_cursor"
+msgstr "Select text"
+
+msgid "pdf.tool_underline"
+msgstr "Underline"
+
+msgid "pdf.tool_strike"
+msgstr "Strikethrough"
+
+msgid "pdf.tool_highlight"
+msgstr "Highlight"
+
+msgid "pdf.tool_pen"
+msgstr "Freehand draw"
+
+msgid "pdf.tool_pin"
+msgstr "Pin color & thickness"
+
+msgid "pdf.tool_undo"
+msgstr "Undo stroke"
+
+msgid "tags.search_placeholder"
+msgstr "Search tags..."
+
+msgid "tags.new_placeholder"
+msgstr "New tag..."
+
+msgid "tags.add"
+msgstr "Add tag"
+
+msgid "tags.no_color"
+msgstr "Normal"
+
+msgid "tags.empty"
+msgstr "No tags yet."
+
+msgid "pdf.save_to_disk"
+msgstr "Save / Download Annotated PDF"
+
+msgid "notes.filter_all"
+msgstr "All"
+
+msgid "notes.filter_quotes"
+msgstr "Quotes"
+
+msgid "notes.filter_notes"
+msgstr "Notes"
+
+msgid "notes.edit"
+msgstr "Edit"
+
+msgid "notes.delete"
+msgstr "Delete"
+
+msgid "notes.comment_placeholder"
+msgstr "Your comment (optional)..."
+
+msgid "pdf.left_short"
+msgstr "Left"
+
+msgid "pdf.right_short"
+msgstr "Right"
+
+msgid "pdf.save_quote"
+msgstr "Save Quote"
+
+msgid "pdf.quote_plus_note"
+msgstr "Quote + Note"
+
+msgid "scope.in_work"
+msgstr "In work"
+
+msgid "scope.all_works"
+msgstr "All works"
+
+msgid "postit.placeholder"
+msgstr "Write a Post-it note..."
+
+msgid "postit.add"
+msgstr "Add Post-it"
+
+msgid "postit.empty"
+msgstr "No Post-its yet."
+
+msgid "postit.delete"
+msgstr "Delete"
+
+msgid "postit.edit"
+msgstr "Edit"
+
+msgid "scratchpad.all_empty"
+msgstr "No saved scratchpads yet."
+
+msgid "scratchpad.current_page"
+msgstr "Current page"
+
+msgid "tags.postits"
+msgstr "Post-its"
+
+msgid "tags.no_results"
+msgstr "No matching items found for this tag."
+
+msgid "tags.try_all_works"
+msgstr "Show in all works"
+
+msgid "menu.file"
+msgstr "File"
+
+msgid "menu.insert"
+msgstr "Insert"
+
+msgid "menu.view"
+msgstr "View"
+
+msgid "menu.about"
+msgstr "About"
+
+msgid "menu.panels"
+msgstr "Panels"
+
+msgid "menu.left_panel"
+msgstr "Left Panel"
+
+msgid "menu.right_panel"
+msgstr "Right Panel"
+
+msgid "menu.language"
+msgstr "Switch Language"
+
+msgid "menu.version"
+msgstr "Version"
+
+msgid "scratchpad.freehand"
+msgstr "Freehand Drawing"
+
+msgid "scratchpad.frames"
+msgstr "Frames"
+
+msgid "frames.rect"
+msgstr "Rectangle / Square"
+
+msgid "frames.oval"
+msgstr "Circle / Oval"
+
+msgid "frames.bg_color"
+msgstr "Background color"
+
+msgid "frames.text_color"
+msgstr "Text color"
+
+msgid "frames.bold"
+msgstr "Bold"
+
+msgid "frames.italic"
+msgstr "Italic"
+
+msgid "frames.case"
+msgstr "Upper / Lower case"
+
+msgid "frames.empty_hint"
+msgstr "Drag or click to draw a frame..."
+
+msgid "frames.placeholder"
+msgstr "Write text..."
